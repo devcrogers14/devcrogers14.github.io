@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CJ Rogers | Projects</title>
+<meta name="description" content="A selection of projects by CJ Rogers.">
+<style>
+:root{color-scheme:dark;--bg:#000;--panel:#0d1117;--line:#30363d;--muted:#9da9b8;--blue:#79c0ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#e6edf3;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit}a:focus-visible{outline:2px solid var(--blue);outline-offset:5px}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}
+header{border-bottom:1px solid var(--line)}nav{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}nav a{text-decoration:none}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--blue)}.navlinks{display:flex;gap:28px;color:#b6c5d7;font-size:.9rem}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center;padding:100px 0}.eyebrow{color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.02;margin:18px 0 24px}
+h1 em{font-style:normal;color:var(--blue)}.lead{color:var(--muted);font-size:1.1rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.button{display:inline-block;border:1px solid var(--line);border-radius:24px;padding:12px 20px;text-decoration:none;font-weight:700}
+.primary{background:var(--blue);border-color:var(--blue);color:#001528}
+.hero-art{aspect-ratio:1;border:1px solid #315476;border-radius:28px;display:grid;place-items:center;background:linear-gradient(135deg,#11283b,#050a10)}
+.hero-art strong{font-size:clamp(5rem,13vw,10rem);letter-spacing:-.1em;color:#b5ddff}
+.hero-art{position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:75%;height:75%;border:1px solid #79c0ff66;border-radius:50%;transform:rotate(-20deg) scaleX(.65)}
+.hero-art:after{content:"";position:absolute;inset:12%;border:1px solid #79c0ff44;border-radius:50%;transform:rotate(35deg) scaleX(.75)}
+section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:32px}h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;margin:8px 0}h3{font-size:1.45rem;margin:0 0 12px}.section-head p,.card p,.about p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{display:flex;flex-direction:column;min-height:340px;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#0a1420,#05080c  70%)}.card:hover{border-color:var(--blue)}
+.number,.tags,.eyebrow{font-family:ui-monospace,monospace}.number{font-size:.75rem;color:var(--blue);letter-spacing:.15em;margin-bottom:48px}.card p{flex:1}.tags{font-size:.75rem;color:#b5dfff;margin:12px 0 24px}.card a{color:var(--blue);text-decoration:none;font-weight:700}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}.about p{font-size:1.1rem}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:20px}
+@keyframes orbit{to{transform:rotate(340deg) scaleX(.65)}}.hero-art:before{animation:orbit 24s linear infinite}
+@media(prefers-reduced-motion:reduce){.hero-art:before{animation:none}html{scroll-behavior:auto}}
+@media(max-width:760px){.hero,.about,.grid{grid-template-columns:1fr}.hero{padding:64px 0}.hero-art{max-width:400px;width:100%}section{padding:64px 0}.navlinks{gap:14px}}
+</style></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top">CJ <span>/ DEV</span></a><div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/devcrogers14">GitHub ↗</a></div></nav></header>
+<main id="top" class="wrap"><div class="hero"><div><p class="eyebrow">~/CJ/portfolio // hello, world</p><h1>Curiosity,<br><em>compiled.</em></h1><p class="lead">Hi, I'm CJ. These projects explore software, games and tools.</p>
+<div class="actions"><a class="button primary" href="#work">Explore the work ↓</a><a class="button" href="https://github.com/devcrogers14">GitHub ↗</a></div></div>
+<div class="hero-art" aria-hidden="true"><span style="position:absolute;top:22px;left:24px;font:12px monospace;color:#79c0ff">● ● ● &nbsp; ~/cj</span><strong>CJ</strong><span style="position:absolute;bottom:22px;left:24px;font:12px monospace;color:#79c0ff">[ build / break / learn ]</span></div></div>
+<section id="work"><div class="section-head"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I've built.</h2></div><p>A few projects from the archive.</p></div><div class="grid">
+<article class="card"><div class="number">01 / WEB APP</div><h3>Budgetron 3000</h3><p>A classroom budgeting app with accounts, goals, charts, a calendar and optional Gemini chat.</p><div class="tags">HTML / CSS / JAVASCRIPT</div><a href="https://github.com/devcrogers14/Budgeteer-3000">View repository ↗</a></article>
+<article class=card><div class=number>02 / GAME</div><h3>Untitled 2D Game</h3><p>A Godot platformer for Windows, with coins, platforms and slimes.</p><div class=tags>GODOT / GAME DEV</div><a href="https://github.com/devcrogers14/Untitled-2D-Game-Release">View repository ↗</a></article>
+<article class=card><div class=number>03 / TOOL</div><h3>Canvas Readability</h3><p>A Python MCP server with read-only Canvas tools for courses, assignments and modules.</p><div class=tags>PYTHON / MCP</div><a href="https://github.com/devcrogers14/Canvas-API-to-Readibility">View repository ↗</a></article>
+</div></section><section id=about class=about><div><p class=eyebrow>02 / ABOUT</p><h2>Always curious.<br>Always building.</h2></div><div><p>I'm CJ. I like exploring ideas through code, from useful tools to playful worlds.</p><a href="https://github.com/devcrogers14">Find me on GitHub ↗</a></div></section></main><footer class=wrap>CJ / DEV <span>BUILT WITH CURIOSITY ✦</span></footer></body></html>
