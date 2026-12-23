@@ -1,48 +1,221 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CJ Rogers | Projects</title>
-<meta name="description" content="A selection of projects by CJ Rogers.">
-<style>
-:root{color-scheme:dark;--bg:#000;--panel:#0d1117;--line:#30363d;--muted:#9da9b8;--blue:#79c0ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#e6edf3;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
-a{color:inherit}a:focus-visible{outline:2px solid var(--blue);outline-offset:5px}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}
-header{border-bottom:1px solid var(--line)}nav{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}nav a{text-decoration:none}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--blue)}.navlinks{display:flex;gap:28px;color:#b6c5d7;font-size:.9rem}
-.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center;padding:100px 0}.eyebrow{color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.02;margin:18px 0 24px}
-h1 em{font-style:normal;color:var(--blue)}.lead{color:var(--muted);font-size:1.1rem}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.button{display:inline-block;border:1px solid var(--line);border-radius:24px;padding:12px 20px;text-decoration:none;font-weight:700}
-.primary{background:var(--blue);border-color:var(--blue);color:#001528}
-.hero-art{aspect-ratio:1;border:1px solid #315476;border-radius:28px;display:grid;place-items:center;background:linear-gradient(135deg,#11283b,#050a10)}
-.hero-art strong{font-size:clamp(5rem,13vw,10rem);letter-spacing:-.1em;color:#b5ddff}
-.hero-art{position:relative;overflow:hidden}
-.hero-art:before{content:"";position:absolute;width:75%;height:75%;border:1px solid #79c0ff66;border-radius:50%;transform:rotate(-20deg) scaleX(.65)}
-.hero-art:after{content:"";position:absolute;inset:12%;border:1px solid #79c0ff44;border-radius:50%;transform:rotate(35deg) scaleX(.75)}
-section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:32px}h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;margin:8px 0}h3{font-size:1.45rem;margin:0 0 12px}.section-head p,.card p,.about p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{display:flex;flex-direction:column;min-height:340px;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#0a1420,#05080c  70%)}.card:hover{border-color:var(--blue)}
-.number,.tags,.eyebrow{font-family:ui-monospace,monospace}.number{font-size:.75rem;color:var(--blue);letter-spacing:.15em;margin-bottom:48px}.card p{flex:1}.tags{font-size:.75rem;color:#b5dfff;margin:12px 0 24px}.card a{color:var(--blue);text-decoration:none;font-weight:700}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}.about p{font-size:1.1rem}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:20px}
-@keyframes orbit{to{transform:rotate(340deg) scaleX(.65)}}.hero-art:before{animation:orbit 24s linear infinite}
-@media(prefers-reduced-motion:reduce){.hero-art:before{animation:none}html{scroll-behavior:auto}}
-@media(max-width:760px){.hero,.about,.grid{grid-template-columns:1fr}.hero{padding:64px 0}.hero-art{max-width:400px;width:100%}section{padding:64px 0}.navlinks{gap:14px}}
-.hero-art{background:#0d1117;border-radius:0;border-color:#30363d;max-width:340px;width:100%;justify-self:end}.hero-art:before,.hero-art:after{display:none}.button{border-radius:3px}
-.grid{grid-template-columns:1fr;gap:0}.card{min-height:0;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0}.number{margin-bottom:10px}.tags{margin:10px 0}
-</style></head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CJ Rogers | Portfolio</title>
+  <meta name="description" content="CJ Rogers — Computer Science student at Illinois Tech (Class of 2030). Software, WebGL games, and tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-<header><nav class="wrap"><a class="brand" href="#top">CJ <span>/ DEV</span></a><div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="https://www.linkedin.com/in/crogers14">LinkedIn ↗</a><a href="https://github.com/devcrogers14">GitHub ↗</a></div></nav></header>
-<main id="top" class="wrap"><div class="hero"><div><p class="eyebrow">~/CJ/portfolio // hello, world</p><h1>Hi, I'm CJ.<br><em>I build things.</em></h1><p class="lead">Computer science student at Illinois Tech. I make software, games and tools.</p>
-<div class="actions"><a class="button primary" href="#work">Explore the work ↓</a><a class="button" href="https://github.com/devcrogers14">GitHub ↗</a><a class="button" href="https://www.linkedin.com/in/crogers14">LinkedIn ↗</a></div></div>
-<div class="hero-art" aria-hidden="true"><span style="position:absolute;top:22px;left:24px;font:12px monospace;color:#79c0ff">● ● ● &nbsp; ~/cj</span><picture style="display:block;width:100%">
-  <source media="(prefers-reduced-motion: reduce)" srcset="smart-monkey.png">
-  <img src="monkey-clouds.gif" alt="" style="display:block;width:100%;aspect-ratio:3/2;object-fit:contain">
-</picture><span style="position:absolute;bottom:22px;left:24px;font:12px monospace;color:#79c0ff">[ build / break / learn ]</span></div></div>
-<section id="work"><div class="section-head"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I've built.</h2></div><p>Selected software, games, and tools.</p></div><div class="grid">
-<article class="card"><div class="number">01 / WEB APP</div><h3>Study Jungle (Canvas Dashboard)</h3><p>A local full-stack Canvas LMS dashboard combining assignments, modules, calendar views, What-If grade projections, and offline caching.</p><div class="tags">PYTHON / JAVASCRIPT / CANVAS API</div><a href="https://github.com/devcrogers14/Canvas-Web-App">View repository ↗</a></article>
-<article class="card"><div class="number">02 / WEBGL GAME</div><h3>Forgefall — The Cinder Vault</h3><p>A single-file WebGL browser dungeon crawler with destructible props, weapon and relic pickups, a minimap, and a multi-phase boss fight.</p><div class="tags">WEBGL / JAVASCRIPT / HTML5 CANVAS</div><a href="https://github.com/devcrogers14/Forgefall-WebGL">View repository ↗</a></article>
-<article class="card"><div class="number">03 / GODOT GAME</div><h3>Skelebob vs Goblins</h3><p>A 2D pixel-art Godot 4.7 platformer featuring custom animations, goblin patrols, and multiple levels.</p><div class="tags">GODOT 4.7 / GDSCRIPT</div><a href="https://github.com/devcrogers14/Skelebob-Vs-Goblins">View repository ↗</a></article>
-<article class="card"><div class="number">04 / TOOL</div><h3>Canvas Readability MCP</h3><p>A Python MCP server with read-only Canvas tools for courses, assignments, and modules.</p><div class="tags">PYTHON / MCP</div><a href="https://github.com/devcrogers14/Canvas-API-to-Readibility">View repository ↗</a></article>
-<article class="card"><div class="number">05 / WEB APP</div><h3>Budgetron 3000</h3><p>A classroom budgeting app with accounts, goals, charts, a calendar, and optional Gemini chat.</p><div class="tags">HTML / CSS / JAVASCRIPT</div><a href="https://github.com/devcrogers14/Budgeteer-3000">View repository ↗</a></article>
-</div></section><section id=about class=about><div><p class=eyebrow>02 / ABOUT</p><h2>Always curious.<br>Always building.</h2></div><div><p>I'm a computer science student at Illinois Tech. I got into coding after years of taking things apart to see how they worked. On Budgetron, I led backend development and worked on the login system and AI chat. I'm interested in cybersecurity and building software people can rely on.</p><a href="https://github.com/devcrogers14">Find me on GitHub ↗</a></div></section></main><footer class=wrap>CJ / DEV <span>BUILT WITH CURIOSITY ✦</span></footer></body></html>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Top-center tabs that hide as the user scrolls down -->
+  <header class="site-header" id="siteHeader">
+    <nav class="wrap nav-bar" aria-label="Primary navigation">
+      <a class="mobile-brand" href="#Home">CJ <span>/ DEV</span></a>
+      <div class="nav-tabs" id="navTabs">
+        <a class="nav-tab active" href="#Home">Home</a>
+        <a class="nav-tab" href="#About">About</a>
+        <a class="nav-tab" href="#Portfolio">Portfolio</a>
+        <a class="nav-tab" href="#Contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Hero Section -->
+    <section id="Home" class="hero">
+      <div class="reveal visible">
+        <p class="eyebrow">~/cj/portfolio // hello, world</p>
+        <h1>Hi, I'm CJ.<br><span class="gradient-text">I build things.</span></h1>
+        <div class="typing-line" aria-live="polite">
+          <span id="typingText">CS Student @ Illinois Tech '30</span><span class="typing-cursor" aria-hidden="true"></span>
+        </div>
+        <p class="hero-lead">
+          Computer Science major at Illinois Institute of Technology (Class of 2030).
+          I build full-stack web apps, WebGL &amp; Godot games, and developer tools.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#Portfolio">View Projects →</a>
+          <a class="btn" href="#Contact">Contact Me</a>
+          <a class="btn" href="https://github.com/devcrogers14" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <!-- Coding Monkey Terminal Card -->
+      <aside class="glass-card monkey-card reveal visible" aria-label="Coding Monkey Terminal">
+        <div class="terminal-bar">
+          <span class="terminal-dots"><span></span><span></span><span></span></span>
+          <span>~/cj — zsh</span>
+        </div>
+        <div class="monkey-frame">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="smart-monkey.png">
+            <img src="monkey-clouds.gif" alt="Coding monkey ASCII animation">
+          </picture>
+        </div>
+        <div class="terminal-footer">
+          <span class="accent">[ build / break / learn ]</span>
+          <span>IIT '30</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About Section -->
+    <section id="About" class="reveal">
+      <div class="section-header">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>Always curious. <span class="gradient-text">Always building.</span></h2>
+      </div>
+      <div class="glass-card about-card">
+        <div class="about-highlight">
+          <span class="about-badge">Illinois Tech · B.S. Computer Science (2030)</span>
+          <h3>About Me</h3>
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm CJ Rogers, a Computer Science student at Illinois Institute of Technology (IIT) graduating in 2030.
+            I got into programming after years of taking things apart to see how they worked.
+          </p>
+          <p>
+            Whether it's leading backend &amp; authentication on web apps, building single-file WebGL dungeon crawlers,
+            creating Godot platformers, or writing Python MCP tools, I enjoy shipping software people can rely on —
+            with a growing focus on cybersecurity.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Projects & Tech Stack tabs) -->
+    <section id="Portfolio" class="reveal">
+      <div class="portfolio-top">
+        <div>
+          <p class="eyebrow">02 / PORTFOLIO</p>
+          <h2>Projects &amp; <span class="gradient-text">Tech Stack</span></h2>
+        </div>
+        <div class="portfolio-tabs" role="tablist" aria-label="Portfolio sections">
+          <button class="portfolio-tab-btn active" type="button" role="tab" aria-selected="true" data-tab="projects">
+            Projects
+          </button>
+          <button class="portfolio-tab-btn" type="button" role="tab" aria-selected="false" data-tab="tech">
+            Tech Stack
+          </button>
+        </div>
+      </div>
+
+      <div id="tab-projects" class="tab-panel active" role="tabpanel">
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+
+      <div id="tab-tech" class="tab-panel" role="tabpanel">
+        <div class="tech-grid" id="techGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="Contact" class="reveal">
+      <div class="section-header">
+        <p class="eyebrow">03 / CONTACT</p>
+        <h2>Get in <span class="gradient-text">touch.</span></h2>
+        <p>Reach out directly via LinkedIn, email, or phone.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a class="glass-card contact-card" href="https://www.linkedin.com/in/crogers14" target="_blank" rel="noopener noreferrer">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+            </svg>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/crogers14</span>
+          <div class="contact-action-row">
+            <span>Connect ↗</span>
+          </div>
+        </a>
+
+        <a class="glass-card contact-card" href="mailto:charlesrogers0624@gmail.com">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">charlesrogers0624@gmail.com</span>
+          <div class="contact-action-row">
+            <span>Send email ↗</span>
+            <button class="copy-btn" type="button" data-copy="charlesrogers0624@gmail.com">Copy</button>
+          </div>
+        </a>
+
+        <a class="glass-card contact-card" href="tel:+17089219448">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">(708) 921-9448</span>
+          <div class="contact-action-row">
+            <span>Call / Text ↗</span>
+            <button class="copy-btn" type="button" data-copy="7089219448">Copy</button>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">CJ <span>/ DEV</span></div>
+        <div class="footer-links">
+          <a href="#Home">Home</a>
+          <a href="#About">About</a>
+          <a href="#Portfolio">Portfolio</a>
+          <a href="#Contact">Contact</a>
+          <a href="https://github.com/devcrogers14" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/crogers14" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+        <button class="back-to-top" id="backToTop" type="button">Back to Top ↑</button>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CJ Rogers · Illinois Institute of Technology '30</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="detail-overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="glass-card detail-panel">
+      <div class="detail-top">
+        <button class="btn" id="detailClose" type="button">← Back</button>
+        <div class="detail-breadcrumb">Projects &gt; <span id="detailCrumb"></span></div>
+      </div>
+      <h2 id="detailTitle"></h2>
+      <p class="detail-desc" id="detailDesc"></p>
+      <div class="detail-tech-label">Technologies Used</div>
+      <div class="tech-badges" id="detailTech"></div>
+      <div class="detail-actions">
+        <a class="btn btn-primary" id="detailRepo" href="#" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
